@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+*.log
+
+# Local checkpoints and model weights
+/checkpoints/
+/weights/
+*.safetensors
+*.bin
+*.pt
+*.pth
